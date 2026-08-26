@@ -103,7 +103,7 @@ onMounted(() => {
         </p>
 
         <a
-          href="https://app.didit.ai.kr"
+          href="https://app.didit.io.kr"
           target="_blank"
           rel="noopener noreferrer"
           class="hero-weblink label-1-normal font-semibold"
