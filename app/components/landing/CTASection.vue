@@ -53,7 +53,7 @@
 
       <!-- 웹 보조 링크 -->
       <a
-        href="https://app.didit.ai.kr"
+        href="https://app.didit.io.kr"
         target="_blank"
         rel="noopener noreferrer"
         class="web-link label-1-normal font-semibold"

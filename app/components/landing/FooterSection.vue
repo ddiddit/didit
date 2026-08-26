@@ -36,7 +36,7 @@
           <div class="link-group">
             <p class="link-group-title label-2 font-semibold">소셜</p>
             <a
-              href="https://instagram.com/didit.app"
+              href="https://instagram.com/didit_app"
               target="_blank"
               rel="noopener noreferrer"
               class="footer-link footer-link-icon body-2-normal font-regular"

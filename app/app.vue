@@ -18,7 +18,7 @@ useHead({
         inLanguage: 'ko',
         sameAs: [
           'https://apps.apple.com/kr/app/id6761548843',
-          'https://instagram.com/didit.app',
+          'https://instagram.com/didit_app',
         ],
       }),
     },
